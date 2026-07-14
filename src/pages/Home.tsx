@@ -3,6 +3,7 @@ import { motion, useScroll, useTransform } from 'motion/react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Link } from 'react-router-dom';
+import heroBg from '../assets/images/vesper_hero_bg_1784073074584.jpg';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -48,10 +49,10 @@ export default function Home() {
           className="absolute inset-0 w-full h-full z-0"
           style={{ y, opacity }}
         >
-          <div className="absolute inset-0 bg-black/20 z-10"></div>
+          <div className="absolute inset-0 bg-black/40 z-10"></div>
           <img 
-            src="https://images.unsplash.com/photo-1529141443657-61c0d29cb115?q=80&w=2669&auto=format&fit=crop" 
-            alt="Amalfi Coast"
+            src={heroBg} 
+            alt="Vesper Campaign"
             className="w-full h-full object-cover object-center"
           />
         </motion.div>
